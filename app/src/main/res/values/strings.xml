@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Conversor de Unidades</string>
+
+    <string-array name="opciones_conversion">
+        <item>Temperatura °C / °F</item>
+        <item>Longitud Km / Millas</item>
+        <item>Peso Kg / Lb</item>
+    </string-array>
+</resources>
